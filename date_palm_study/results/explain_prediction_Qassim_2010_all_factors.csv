@@ -1,0 +1,16 @@
+factor,shap_t_ha,lime_t_ha,rank_shap,rank_lime
+Harvest year,-0.0138,-0.0204,2,2
+Soil pH,0.0054,0.0055,5,7
+Soil clay,-0.0036,-0.0002,8,14
+Soil organic carbon,0.0058,0.0049,4,8
+"Mean temp., Mar–Apr",-0.0024,-0.0039,11,9
+"Rain, Mar–Apr",-0.0008,-0.0006,15,13
+"Wind, Mar–Apr",-0.0037,-0.0028,7,10
+"Max. temp., May–Jun",-0.0127,-0.0139,3,3
+"VPD, May–Jun",-0.0016,-0.0022,13,12
+"Max. temp., Jul–Aug",0.0201,0.0284,1,1
+"VPD, Jul–Aug",0.0040,0.0071,6,6
+"Solar radiation, Jul–Aug",0.0027,0.0133,10,4
+"Mean temp., Sep–Oct",0.0030,0.0024,9,11
+"Humidity, Sep–Oct",-0.0013,-0.0122,14,5
+"Rain, Sep–Oct",0.0023,0.0001,12,15

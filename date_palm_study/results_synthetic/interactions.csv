@@ -1,0 +1,4 @@
+pair,strength_t_ha,share_of_total,p05,p95,top3_frequency
+fl_rain x dv_tmax,0.0325524,0.0349304,0.0134604,0.0482151,0.9
+fl_rain x dv_vpd,0.0203588,0.021846,0.0103709,0.0503243,0.666667
+fl_rain x dv_rad,0.0170275,0.0182713,0.00283329,0.0193178,0.133333

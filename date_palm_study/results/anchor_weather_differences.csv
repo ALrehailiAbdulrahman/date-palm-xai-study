@@ -1,0 +1,33 @@
+inputs,method,rmse,rmse_pct,mae,mape_pct,r2,skill,weather_skill
+weather,baseline_all,1.43966,20.881,1.155,17.3656,0.502737,,
+weather,baseline_last5,1.13648,16.4836,0.795532,12.0743,0.690125,,
+weather,baseline_last1,0.631771,9.16328,0.412446,6.3047,0.90424,,
+weather,baseline_trend,1.42439,20.6595,1.05262,14.9079,0.513232,,
+weather,rf_year,0.637826,9.25109,0.428727,6.5633,0.902396,,
+weather,rf_year_soil,0.671432,9.73852,0.464246,7.09638,0.891839,,
+weather,rf_full,0.642998,9.32612,0.414112,6.30483,0.900806,False,False
+weather,xgb_year,0.638822,9.26554,0.432359,6.63051,0.902091,,
+weather,xgb_year_soil,0.650792,9.43916,0.439347,6.73397,0.898387,,
+weather,xgb_full,0.642926,9.32507,0.416677,6.35001,0.900829,False,False
+weather,ridge_year,0.63761,9.24796,0.431804,6.65244,0.902462,,
+weather,ridge_year_soil,0.63388,9.19386,0.421081,6.45913,0.9036,,
+weather,ridge_full,0.666139,9.66176,0.434547,6.62285,0.893538,False,False
+weather,svr_year,0.635713,9.22044,0.413692,6.33117,0.903041,,
+weather,svr_year_soil,0.626836,9.09169,0.434118,6.69174,0.90573,,
+weather,svr_full,0.646743,9.38042,0.432147,6.59257,0.899648,False,False
+weather differences,baseline_all,1.43966,20.881,1.155,17.3656,0.502737,,
+weather differences,baseline_last5,1.13648,16.4836,0.795532,12.0743,0.690125,,
+weather differences,baseline_last1,0.631771,9.16328,0.412446,6.3047,0.90424,,
+weather differences,baseline_trend,1.42439,20.6595,1.05262,14.9079,0.513232,,
+weather differences,rf_year,0.637826,9.25109,0.428727,6.5633,0.902396,,
+weather differences,rf_year_soil,0.671432,9.73852,0.464246,7.09638,0.891839,,
+weather differences,rf_full,0.684555,9.92886,0.460465,6.97745,0.88757,False,False
+weather differences,xgb_year,0.638822,9.26554,0.432359,6.63051,0.902091,,
+weather differences,xgb_year_soil,0.650792,9.43916,0.439347,6.73397,0.898387,,
+weather differences,xgb_full,0.670818,9.72962,0.441002,6.74376,0.892037,False,False
+weather differences,ridge_year,0.63761,9.24796,0.431804,6.65244,0.902462,,
+weather differences,ridge_year_soil,0.63388,9.19386,0.421081,6.45913,0.9036,,
+weather differences,ridge_full,0.660031,9.57315,0.445527,6.81957,0.895482,False,False
+weather differences,svr_year,0.635713,9.22044,0.413692,6.33117,0.903041,,
+weather differences,svr_year_soil,0.626836,9.09169,0.434118,6.69174,0.90573,,
+weather differences,svr_full,0.658279,9.54774,0.448939,6.84391,0.896036,False,False

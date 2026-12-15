@@ -1,0 +1,76 @@
+model,method,factor,group,importance_t_ha,rank,rank_without_year,direction,top5_frequency,same_direction,shuffled_max_top5_frequency,stable
+rf,shap,harvest_year,year,0.0123046,2,,-1,0.666667,0.933333,0.833333,False
+rf,shap,soil_ph,soil,0.00454552,10,9,-1,0.0666667,0.866667,0.333333,False
+rf,shap,soil_clay_pct,soil,0.00455524,9,8,1,0,0.633333,0.566667,False
+rf,shap,soil_soc_g_kg,soil,0.00884196,3,2,-1,0.2,0.966667,0.166667,False
+rf,shap,fl_tmean,flowering,0.00558697,8,7,1,0.366667,0.6,0.833333,False
+rf,shap,fl_rain,flowering,0.00379175,12,11,-1,0.133333,0.766667,0.9,False
+rf,shap,fl_wind,flowering,0.00810199,5,4,1,0.633333,0.9,0.9,False
+rf,shap,fs_tmax,fruit set,0.00620735,7,6,-1,0.233333,1,0.6,False
+rf,shap,fs_vpd,fruit set,0.00309494,14,13,-1,0.0333333,0.566667,0.833333,False
+rf,shap,dv_tmax,development,0.0176139,1,1,1,0.733333,0.866667,0.733333,False
+rf,shap,dv_vpd,development,0.008638,4,3,1,0.6,0.8,0.933333,False
+rf,shap,dv_rad,development,0.00255903,15,14,-1,0.2,0.633333,0.866667,False
+rf,shap,rp_tmean,ripening,0.0072458,6,5,1,0.566667,0.666667,0.766667,False
+rf,shap,rp_rh,ripening,0.00364912,13,12,-1,0.333333,0.566667,0.9,False
+rf,shap,rp_rain,ripening,0.00380244,11,10,1,0.233333,0.666667,0.833333,False
+ridge,shap,harvest_year,year,0.0066448,11,,-1,0.533333,0.633333,1,False
+ridge,shap,soil_ph,soil,0.00650022,12,11,-1,0.166667,0.7,0.533333,False
+ridge,shap,soil_clay_pct,soil,0.00907429,10,10,-1,0.166667,0.766667,0.933333,False
+ridge,shap,soil_soc_g_kg,soil,0.0320792,3,3,-1,0.5,0.933333,0.433333,False
+ridge,shap,fl_tmean,flowering,0.0203,5,5,-1,0.133333,0.966667,0.9,False
+ridge,shap,fl_rain,flowering,0.0165845,7,7,-1,0.133333,0.866667,0.766667,False
+ridge,shap,fl_wind,flowering,0.00593761,13,12,1,0,0.833333,1,False
+ridge,shap,fs_tmax,fruit set,0.0415313,2,2,-1,0.7,0.866667,0.833333,False
+ridge,shap,fs_vpd,fruit set,0.0100233,9,9,1,0.6,0.533333,0.966667,False
+ridge,shap,dv_tmax,development,0.0650559,1,1,1,0.733333,0.9,0.966667,False
+ridge,shap,dv_vpd,development,0.0259884,4,4,-1,0.5,0.766667,0.933333,False
+ridge,shap,dv_rad,development,0.0162032,8,8,-1,0.266667,0.8,0.9,False
+ridge,shap,rp_tmean,ripening,0.00437165,14,13,1,0.3,0.666667,0.966667,False
+ridge,shap,rp_rh,ripening,0.0196109,6,6,-1,0.266667,0.933333,0.9,False
+ridge,shap,rp_rain,ripening,0.00321748,15,14,-1,0,0.7,0.666667,False
+rf,lime,harvest_year,year,0.0167979,1,,-1,0.8,0.933333,0.933333,False
+rf,lime,soil_ph,soil,0.0036979,9,8,-1,0.0666667,0.866667,0.333333,False
+rf,lime,soil_clay_pct,soil,0.00156604,15,14,1,0,0.533333,0.633333,False
+rf,lime,soil_soc_g_kg,soil,0.00674684,4,3,-1,0.133333,0.966667,0.133333,False
+rf,lime,fl_tmean,flowering,0.00442189,8,7,1,0.366667,0.533333,0.866667,False
+rf,lime,fl_rain,flowering,0.00339189,10,9,-1,0.166667,0.833333,0.866667,False
+rf,lime,fl_wind,flowering,0.00709944,3,2,1,0.6,0.9,0.933333,False
+rf,lime,fs_tmax,fruit set,0.00669288,6,5,-1,0.233333,1,0.366667,False
+rf,lime,fs_vpd,fruit set,0.00158424,13,12,-1,0.1,0.5,0.6,False
+rf,lime,dv_tmax,development,0.016431,2,1,1,0.7,0.933333,0.833333,False
+rf,lime,dv_vpd,development,0.00669762,5,4,1,0.466667,0.833333,1,False
+rf,lime,dv_rad,development,0.00334902,11,10,-1,0.333333,0.666667,0.866667,False
+rf,lime,rp_tmean,ripening,0.00243493,12,11,1,0.4,0.6,0.733333,False
+rf,lime,rp_rh,ripening,0.00602919,7,6,-1,0.466667,0.6,0.933333,False
+rf,lime,rp_rain,ripening,0.00158083,14,13,1,0.166667,0.733333,0.733333,False
+ridge,lime,harvest_year,year,0.0066279,11,,-1,0.533333,0.633333,1,False
+ridge,lime,soil_ph,soil,0.00648768,12,11,-1,0.166667,0.7,0.533333,False
+ridge,lime,soil_clay_pct,soil,0.0090538,10,10,-1,0.166667,0.766667,0.933333,False
+ridge,lime,soil_soc_g_kg,soil,0.0320129,3,3,-1,0.5,0.933333,0.433333,False
+ridge,lime,fl_tmean,flowering,0.0202479,5,5,-1,0.133333,0.966667,0.9,False
+ridge,lime,fl_rain,flowering,0.0165355,7,7,-1,0.133333,0.866667,0.766667,False
+ridge,lime,fl_wind,flowering,0.00592679,13,12,1,0,0.833333,1,False
+ridge,lime,fs_tmax,fruit set,0.0414454,2,2,-1,0.7,0.866667,0.833333,False
+ridge,lime,fs_vpd,fruit set,0.0100026,9,9,1,0.6,0.533333,0.966667,False
+ridge,lime,dv_tmax,development,0.0648414,1,1,1,0.733333,0.9,0.966667,False
+ridge,lime,dv_vpd,development,0.0259003,4,4,-1,0.5,0.766667,0.933333,False
+ridge,lime,dv_rad,development,0.0161604,8,8,-1,0.266667,0.8,0.9,False
+ridge,lime,rp_tmean,ripening,0.0043588,14,13,1,0.3,0.666667,0.966667,False
+ridge,lime,rp_rh,ripening,0.0195635,6,6,-1,0.266667,0.933333,0.9,False
+ridge,lime,rp_rain,ripening,0.00321125,15,14,-1,0,0.7,0.666667,False
+xgb,shap,harvest_year,year,0.00545402,5,,,,,,
+xgb,shap,soil_ph,soil,0.00270346,9,8,,,,,
+xgb,shap,soil_clay_pct,soil,0.00107963,13,12,,,,,
+xgb,shap,soil_soc_g_kg,soil,0.00970212,2,2,,,,,
+xgb,shap,fl_tmean,flowering,0.00448379,6,5,,,,,
+xgb,shap,fl_rain,flowering,0.000164378,15,14,,,,,
+xgb,shap,fl_wind,flowering,0.00759682,4,4,,,,,
+xgb,shap,fs_tmax,fruit set,0.00337785,8,7,,,,,
+xgb,shap,fs_vpd,fruit set,0.00240184,11,10,,,,,
+xgb,shap,dv_tmax,development,0.0178014,1,1,,,,,
+xgb,shap,dv_vpd,development,0.00244344,10,9,,,,,
+xgb,shap,dv_rad,development,0.000737719,14,13,,,,,
+xgb,shap,rp_tmean,ripening,0.00355306,7,6,,,,,
+xgb,shap,rp_rh,ripening,0.00792918,3,3,,,,,
+xgb,shap,rp_rain,ripening,0.00149328,12,11,,,,,

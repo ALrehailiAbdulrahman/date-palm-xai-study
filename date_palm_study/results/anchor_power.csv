@@ -1,0 +1,7 @@
+signal_share,weather_differences,rf,ridge,either
+0,False,0,0,0
+0,True,0,0,0
+0.6,False,0,0,0
+0.6,True,0.2917,0.875,0.875
+0.9,False,0,0,0
+0.9,True,0.5417,1,1

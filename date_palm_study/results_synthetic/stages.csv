@@ -1,0 +1,49 @@
+model,method,group,measure,median,p05,p95
+rf,shap,year,sum,0.0339184,0.012597,0.0530674
+rf,shap,year,per_variable,0.0339184,0.012597,0.0530674
+rf,shap,soil,sum,0.0388175,0.0185569,0.0571098
+rf,shap,soil,per_variable,0.0129392,0.00618565,0.0190366
+rf,shap,flowering,sum,0.237943,0.133528,0.420761
+rf,shap,flowering,per_variable,0.0793145,0.0445092,0.140254
+rf,shap,fruit set,sum,0.0184448,0.0128888,0.032559
+rf,shap,fruit set,per_variable,0.0092224,0.00644438,0.0162795
+rf,shap,development,sum,0.245409,0.158869,0.379386
+rf,shap,development,per_variable,0.0818029,0.0529564,0.126462
+rf,shap,ripening,sum,0.054671,0.0336769,0.0831822
+rf,shap,ripening,per_variable,0.0182237,0.0112256,0.0277274
+rf,lime,year,sum,0.0518148,0.022869,0.0821879
+rf,lime,year,per_variable,0.0518148,0.022869,0.0821879
+rf,lime,soil,sum,0.0273791,0.0134228,0.0404135
+rf,lime,soil,per_variable,0.00912636,0.00447427,0.0134712
+rf,lime,flowering,sum,0.192979,0.106945,0.375264
+rf,lime,flowering,per_variable,0.0643264,0.0356485,0.125088
+rf,lime,fruit set,sum,0.0137773,0.00862678,0.0251154
+rf,lime,fruit set,per_variable,0.00688867,0.00431339,0.0125577
+rf,lime,development,sum,0.202866,0.141833,0.322137
+rf,lime,development,per_variable,0.0676222,0.0472776,0.107379
+rf,lime,ripening,sum,0.0405211,0.0250639,0.0660848
+rf,lime,ripening,per_variable,0.013507,0.00835463,0.0220283
+ridge,shap,year,sum,0.271035,0.137725,0.437099
+ridge,shap,year,per_variable,0.271035,0.137725,0.437099
+ridge,shap,soil,sum,0.248992,0.120171,0.560984
+ridge,shap,soil,per_variable,0.0829974,0.040057,0.186995
+ridge,shap,flowering,sum,0.540337,0.460292,0.612849
+ridge,shap,flowering,per_variable,0.180112,0.153431,0.204283
+ridge,shap,fruit set,sum,0.138339,0.0531643,0.239634
+ridge,shap,fruit set,per_variable,0.0691697,0.0265822,0.119817
+ridge,shap,development,sum,0.454263,0.350011,0.715888
+ridge,shap,development,per_variable,0.151421,0.11667,0.238629
+ridge,shap,ripening,sum,0.225227,0.139009,0.312027
+ridge,shap,ripening,per_variable,0.0750758,0.0463364,0.104009
+ridge,lime,year,sum,0.270413,0.137415,0.436101
+ridge,lime,year,per_variable,0.270413,0.137415,0.436101
+ridge,lime,soil,sum,0.248426,0.119898,0.559652
+ridge,lime,soil,per_variable,0.0828087,0.039966,0.186551
+ridge,lime,flowering,sum,0.53888,0.459068,0.611197
+ridge,lime,flowering,per_variable,0.179627,0.153023,0.203732
+ridge,lime,fruit set,sum,0.138033,0.0530733,0.239098
+ridge,lime,fruit set,per_variable,0.0690163,0.0265366,0.119549
+ridge,lime,development,sum,0.452853,0.348951,0.713403
+ridge,lime,development,per_variable,0.150951,0.116317,0.237801
+ridge,lime,ripening,sum,0.224473,0.138509,0.310961
+ridge,lime,ripening,per_variable,0.0748243,0.0461696,0.103654

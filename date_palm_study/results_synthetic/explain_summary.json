@@ -1,0 +1,145 @@
+{
+ "lime_fit_r2": {
+  "rf": {
+   "min": 0.7138369899442376,
+   "median": 0.7999724317673101,
+   "max": 0.8360520255264807
+  },
+  "ridge": {
+   "min": 0.999877472222399,
+   "median": 0.9999975307633081,
+   "max": 0.99999911174544
+  }
+ },
+ "agreement": {
+  "rf_shap vs ridge_shap": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.7142857142857142
+  },
+  "rf_shap vs rf_lime": {
+   "top5_overlap": 1.0,
+   "rank_correlation": 0.9749999999999999
+  },
+  "rf_shap vs ridge_lime": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.7142857142857142
+  },
+  "rf_shap vs xgb_shap": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.8357142857142855
+  },
+  "ridge_shap vs rf_lime": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.7392857142857142
+  },
+  "ridge_shap vs ridge_lime": {
+   "top5_overlap": 1.0,
+   "rank_correlation": 1.0
+  },
+  "ridge_shap vs xgb_shap": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.8642857142857141
+  },
+  "rf_lime vs ridge_lime": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.7392857142857142
+  },
+  "rf_lime vs xgb_shap": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.8392857142857142
+  },
+  "ridge_lime vs xgb_shap": {
+   "top5_overlap": 0.8,
+   "rank_correlation": 0.8642857142857141
+  },
+  "rf_lime between seeds": {
+   "top5_overlap": 1.0,
+   "rank_correlation": 0.9952380952380951
+  },
+  "ridge_lime between seeds": {
+   "top5_overlap": 1.0,
+   "rank_correlation": 1.0
+  }
+ },
+ "settings": {
+  "data_rf": {
+   "2007": {
+    "anchor": "all",
+    "shrink": 0.5,
+    "params": {
+     "min_samples_leaf": 3,
+     "max_features": 1.0
+    }
+   },
+   "2008": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "min_samples_leaf": 3,
+     "max_features": 1.0
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 1.0
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 1.0
+    }
+   },
+   "2011": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "min_samples_leaf": 3,
+     "max_features": 1.0
+    }
+   }
+  },
+  "data_ridge": {
+   "2007": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "alpha": 10
+    }
+   },
+   "2008": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "alpha": 10
+    }
+   },
+   "2009": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "alpha": 10
+    }
+   },
+   "2010": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "alpha": 1
+    }
+   },
+   "2011": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "alpha": 1
+    }
+   }
+  }
+ }
+}

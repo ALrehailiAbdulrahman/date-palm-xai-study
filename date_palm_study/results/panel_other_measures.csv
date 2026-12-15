@@ -1,0 +1,8 @@
+model,measure,jaccard,rank_correlation
+rf,split halves of the explained rows,0.870714,
+rf,"more seasons, same rows",0.628571,0.622857
+rf,between test seasons,0.414286,0.438681
+ridge,split halves of the explained rows,0.681429,
+ridge,"more seasons, same rows",0.39246,0.313407
+ridge,between test seasons,0.396825,0.262418
+"rf, ridge, xgb",three learners,0.428571,0.481319

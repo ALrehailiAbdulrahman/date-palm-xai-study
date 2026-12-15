@@ -1,0 +1,22 @@
+Qassim, harvest year 2010
+
+Predicted yield: 4.55 t/ha (likely range 4.01 to 4.80, from the errors in the other test years)
+Starting value:  4.52 t/ha (last year's yield)
+Change added by the model: +0.03 t/ha
+
+Largest contributions to that change, compared with the average training row:
+  Max. temp., Jul–Aug       +0.020 t/ha   among the top five in 73% of refits: NOT stable
+  Harvest year              -0.014 t/ha   among the top five in 67% of refits: NOT stable
+  Max. temp., May–Jun       -0.013 t/ha   among the top five in 23% of refits: NOT stable
+  Soil organic carbon       +0.006 t/ha   among the top five in 20% of refits: NOT stable
+  Soil pH                   +0.005 t/ha   among the top five in 7% of refits: NOT stable
+
+LIME explanation of the same row (local linear fit to the model, R2 0.46):
+  Max. temp., Jul–Aug       +0.028 t/ha
+  Harvest year              -0.020 t/ha
+  Max. temp., May–Jun       -0.014 t/ha
+  Solar radiation, Jul–Aug  +0.013 t/ha
+  Humidity, Sep–Oct         -0.012 t/ha
+
+WARNING: this model did not predict better than last year's yield, so the contributions describe the model and not the crop.
+WARNING: no factor was stable when the model was refitted. Do not base farm decisions on this list.

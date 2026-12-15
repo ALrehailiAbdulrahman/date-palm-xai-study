@@ -1,0 +1,31 @@
+model,method,group,total,per_variable
+rf,lime,development,0.228159,0.0760529
+rf,lime,flowering,0.221688,0.0738959
+rf,lime,fruit set,0.0119715,0.00598576
+rf,lime,ripening,0.0373465,0.0124488
+rf,lime,soil,0.0322137,0.0107379
+rf,lime,year,0.0372232,0.0372232
+rf,shap,development,0.243084,0.0810279
+rf,shap,flowering,0.280827,0.0936091
+rf,shap,fruit set,0.0146457,0.00732285
+rf,shap,ripening,0.0512984,0.0170995
+rf,shap,soil,0.0397633,0.0132544
+rf,shap,year,0.0206327,0.0206327
+ridge,lime,development,0.369711,0.123237
+ridge,lime,flowering,0.520361,0.173454
+ridge,lime,fruit set,0.154913,0.0774563
+ridge,lime,ripening,0.241228,0.0804093
+ridge,lime,soil,0.14817,0.04939
+ridge,lime,year,0.293193,0.293193
+ridge,shap,development,0.370788,0.123596
+ridge,shap,flowering,0.521732,0.173911
+ridge,shap,fruit set,0.155258,0.0776292
+ridge,shap,ripening,0.242047,0.0806822
+ridge,shap,soil,0.148507,0.0495023
+ridge,shap,year,0.293861,0.293861
+xgb,shap,development,0.223754,0.0745847
+xgb,shap,flowering,0.272859,0.0909529
+xgb,shap,fruit set,0.0573042,0.0286521
+xgb,shap,ripening,0.0901866,0.0300622
+xgb,shap,soil,0.0543941,0.0181314
+xgb,shap,year,0.0468809,0.0468809

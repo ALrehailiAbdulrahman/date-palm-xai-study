@@ -1,0 +1,639 @@
+{
+ "rules": {
+  "rf": {
+   "skill": false,
+   "weather_skill": false,
+   "comparisons": {
+    "all": {
+     "gain": 0.795256838337359,
+     "lo": 0.37567369466905975,
+     "hi": 1.252977415666568,
+     "years_better": 5
+    },
+    "last5": {
+     "gain": 0.4997747863346387,
+     "lo": 0.18564589269718054,
+     "hi": 0.7443004348892504,
+     "years_better": 5
+    },
+    "last1": {
+     "gain": -0.029932974846345717,
+     "lo": -0.04770001180660558,
+     "hi": -0.004029877602117495,
+     "years_better": 0
+    },
+    "trend": {
+     "gain": 0.672250543677793,
+     "lo": 0.29609941729183903,
+     "hi": 0.9709747826467053,
+     "years_better": 5
+    },
+    "year_soil": {
+     "gain": 0.042016115831492895,
+     "lo": -0.018239980672216476,
+     "hi": 0.08999979583223036,
+     "years_better": 3
+    }
+   }
+  },
+  "xgb": {
+   "skill": false,
+   "weather_skill": false,
+   "comparisons": {
+    "all": {
+     "gain": 0.7962914821596533,
+     "lo": 0.3831846501170677,
+     "hi": 1.2598115716218363,
+     "years_better": 5
+    },
+    "last5": {
+     "gain": 0.5008094301569329,
+     "lo": 0.19189028546066525,
+     "hi": 0.7402830427199494,
+     "years_better": 5
+    },
+    "last1": {
+     "gain": -0.028898331024051482,
+     "lo": -0.05191327275887556,
+     "hi": 0.006538802114357212,
+     "years_better": 0
+    },
+    "trend": {
+     "gain": 0.6732851875000873,
+     "lo": 0.31015891443713717,
+     "hi": 0.9638816196520357,
+     "years_better": 5
+    },
+    "year_soil": {
+     "gain": -0.009893384839359864,
+     "lo": -0.02936863817455091,
+     "hi": 0.02137356839195584,
+     "years_better": 2
+    }
+   }
+  },
+  "ridge": {
+   "skill": false,
+   "weather_skill": false,
+   "comparisons": {
+    "all": {
+     "gain": 0.7994418364105519,
+     "lo": 0.36788637862428275,
+     "hi": 1.2638788128786163,
+     "years_better": 5
+    },
+    "last5": {
+     "gain": 0.5039597844078315,
+     "lo": 0.17449931264908503,
+     "hi": 0.7581689916101334,
+     "years_better": 5
+    },
+    "last1": {
+     "gain": -0.02574797677315288,
+     "lo": -0.042473868215079084,
+     "hi": -0.011304909987180393,
+     "years_better": 1
+    },
+    "trend": {
+     "gain": 0.6764355417509859,
+     "lo": 0.29333815598824237,
+     "hi": 0.979509830085692,
+     "years_better": 5
+    },
+    "year_soil": {
+     "gain": -0.005350923723506762,
+     "lo": -0.02949248884141522,
+     "hi": 0.010924449347600793,
+     "years_better": 2
+    }
+   }
+  },
+  "svr": {
+   "skill": false,
+   "weather_skill": false,
+   "comparisons": {
+    "all": {
+     "gain": 0.8032942199477665,
+     "lo": 0.3861395640007174,
+     "hi": 1.2558530006605841,
+     "years_better": 5
+    },
+    "last5": {
+     "gain": 0.5078121679450461,
+     "lo": 0.19277513608099728,
+     "hi": 0.7522323758427325,
+     "years_better": 5
+    },
+    "last1": {
+     "gain": -0.02189559323593826,
+     "lo": -0.03656259519456909,
+     "hi": 0.00020503847634286126,
+     "years_better": 0
+    },
+    "trend": {
+     "gain": 0.6802879252882005,
+     "lo": 0.3023724079225084,
+     "hi": 0.9794807843606766,
+     "years_better": 5
+    },
+    "year_soil": {
+     "gain": 0.02827128242205934,
+     "lo": -0.06407499629792383,
+     "hi": 0.12978671087463925,
+     "years_better": 2
+    }
+   }
+  }
+ },
+ "settings": {
+  "rf_year": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "min_samples_leaf": 3,
+     "max_features": 0.33
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   }
+  },
+  "rf_year_soil": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 1.0
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "min_samples_leaf": 3,
+     "max_features": 1.0
+    }
+   }
+  },
+  "rf_full": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 3,
+     "max_features": 1.0
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 1.0
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "min_samples_leaf": 8,
+     "max_features": 0.33
+    }
+   }
+  },
+  "xgb_year": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 2,
+     "n_estimators": 150
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "max_depth": 2,
+     "n_estimators": 150
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   }
+  },
+  "xgb_year_soil": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 2,
+     "n_estimators": 50
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "max_depth": 2,
+     "n_estimators": 50
+    }
+   }
+  },
+  "xgb_full": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 2,
+     "n_estimators": 50
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 2,
+     "n_estimators": 50
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 1,
+     "n_estimators": 50
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "max_depth": 2,
+     "n_estimators": 50
+    }
+   }
+  },
+  "ridge_year": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "alpha": 1000
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "alpha": 1000
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 1
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 1
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "alpha": 1
+    }
+   }
+  },
+  "ridge_year_soil": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "alpha": 100
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "alpha": 100
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 1
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 1
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 10
+    }
+   }
+  },
+  "ridge_full": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "alpha": 1000
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "alpha": 1000
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 1
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 1
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "alpha": 1000
+    }
+   }
+  },
+  "svr_year": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "C": 3,
+     "epsilon": 0.1
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "C": 3,
+     "epsilon": 0.1
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "C": 1,
+     "epsilon": 0.1
+    }
+   }
+  },
+  "svr_year_soil": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "C": 1,
+     "epsilon": 0.1
+    }
+   },
+   "2010": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "C": 3,
+     "epsilon": 0.1
+    }
+   },
+   "2011": {
+    "anchor": "all",
+    "shrink": 1.0,
+    "params": {
+     "C": 3,
+     "epsilon": 0.1
+    }
+   }
+  },
+  "svr_full": {
+   "2007": {
+    "anchor": "last1",
+    "shrink": 0.5,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   },
+   "2008": {
+    "anchor": "last1",
+    "shrink": 1.0,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   },
+   "2009": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "C": 3,
+     "epsilon": 0.1
+    }
+   },
+   "2010": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   },
+   "2011": {
+    "anchor": "last1",
+    "shrink": 0.25,
+    "params": {
+     "C": 0.1,
+     "epsilon": 0.1
+    }
+   }
+  }
+ }
+}
