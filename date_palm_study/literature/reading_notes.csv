@@ -1,0 +1,13 @@
+source_id,access_level,peer_review_status,screening_decision,themes,notes
+gasmi2026emerging,FULLTEXT,peer-reviewed,included,yield prediction; VPD,Read in user browser (ScienceDirect open access) 2026-12-14. Closest study: learned models worse than trend baseline; no stable SHAP ranking
+chao2007date,FULLTEXT,peer-reviewed,included,review; temperature; fertilizer,Read in user browser (ASHS) 2026-12-14
+mesnoua2024influence,ABSTRACT,peer-reviewed,included,flowering temperature,
+slavkovic2016effects,ABSTRACT,peer-reviewed,included,flowering temperature,Abstract and section snippets
+torahi2021studying,ABSTRACT,peer-reviewed,included,flowering rain,
+aldakheel2022long,ABSTRACT,peer-reviewed,included,salinity threshold,Abstract and section snippets
+mattar2021effects,ABSTRACT,peer-reviewed,included,salinity x irrigation,Highest water salinity tested is 3.94 dS/m; proposal cites this paper for a 5.5 dS/m limit
+ezz2010response,ABSTRACT,peer-reviewed,included,nitrogen,
+friedman2026optimizing,ABSTRACT,peer-reviewed,included,nitrogen,Young palms
+dehghanisanij2023intelligent,ABSTRACT,peer-reviewed,included,yield prediction,One research station
+allbed2017climate,ABSTRACT,peer-reviewed,included,climate suitability,
+garcia2021wind,ABSTRACT,peer-reviewed,excluded,alternate bearing,Not cited: abstract does not say whether date palm is included
