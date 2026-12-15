@@ -1,0 +1,26 @@
+region,site,soil_ph,soil_clay_pct,soil_sand_pct,soil_soc_g_kg
+Riyadh,Al-Kharj,8.058,26.008,40.848,3.306
+Riyadh,Al-Aflaj,8.205,22.822,43.135,4.285
+Riyadh,Wadi ad-Dawasir,8.189,26.111,36.32,4.959
+Riyadh,Al-Majmaah,7.976,25.954,42.11,1.536
+Qassim,Buraydah,7.994,30.99,35.017,2.193
+Qassim,Unaizah,7.999,30.236,35.369,2.039
+Qassim,Ar Rass,7.981,29.131,34.044,1.677
+Madinah,Madinah,8.022,19.325,48.161,2.294
+Madinah,AlUla,7.849,27.521,41.14,2.813
+Madinah,Khaybar,8.067,23.492,43.306,1.993
+Eastern Region,Al-Ahsa,8.059,20.627,47.695,3.029
+Eastern Region,Qatif,7.96,22.29,52.563,4.343
+Hail,Hail,8.03,31.863,39.723,3.282
+Hail,Baqaa,7.998,34.609,32.604,2.743
+Tabuk,Tabuk,8.137,29.029,43.953,2.345
+Tabuk,Tayma,8.021,33.022,36.335,1.935
+Al-Jouf,Sakaka,8.046,30.92,39.026,2.653
+Al-Jouf,Dumat al-Jandal,8.047,30.782,37.704,2.57
+Makkah,Turabah,8.317,25.564,47.069,4.383
+Makkah,Ranyah,8.263,25.812,48.916,4.08
+Makkah,Al-Khurmah,8.289,25.515,46.852,3.475
+Asir,Bisha,8.143,24.53,46.825,7.38
+Asir,Tathlith,8.306,24.402,38.19,5.699
+Najran,Najran,8.202,21.534,42.496,5.618
+Al-Baha,Al-Aqiq,8.009,23.104,53.333,7.308
