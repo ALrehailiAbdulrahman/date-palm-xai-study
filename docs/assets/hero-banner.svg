@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Skill Before Explanation: Crop-Yield Models and SHAP/LIME Reliability">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="296" rx="16" ry="16" />
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B1020" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="88%" cy="22%" r="32%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B1020" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topHairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.1" />
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="72%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <pattern id="gridPat" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#172033" stroke-width="1" />
+    </pattern>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <path id="tracePath" d="M 215 162 L 540 162 L 560 150 L 920 150 L 940 162 L 1145 162" />
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#gridPat)" opacity="0.7" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glowLeft)" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glowRight)" />
+
+    <!-- Top & bottom gradient hairlines -->
+    <rect x="0" y="2" width="1200" height="2.5" fill="url(#topHairline)" />
+    <rect x="0" y="295.5" width="1200" height="2" fill="url(#topHairline)" opacity="0.55" />
+
+    <!-- Animated Emblem (Left) -->
+    <g transform="translate(112, 108)">
+      <circle cx="0" cy="0" r="62" fill="#0B1324" stroke="#1E293B" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="56" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#6366F1" stroke-width="1.4" stroke-dasharray="10 6" opacity="0.75">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="16s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="32" fill="#111827" stroke="#10B981" stroke-width="1.2" opacity="0.9">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="3.6s" repeatCount="indefinite" />
+      </circle>
+      <!-- Stylized frond + bar-chart icon (crop yield + XAI attribution) -->
+      <rect x="-15" y="4" width="6" height="14" rx="1.5" fill="#22D3EE" />
+      <rect x="-5" y="-6" width="6" height="24" rx="1.5" fill="#10B981" />
+      <rect x="5" y="-14" width="6" height="32" rx="1.5" fill="#A78BFA" />
+      <path d="M -17 19 L 17 19" stroke="#64748B" stroke-width="1.5" stroke-linecap="round" />
+      <path d="M -14 -4 Q -2 -18 14 -16" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="14" cy="-16" r="2.8" fill="#34D399" filter="url(#softGlow)" />
+    </g>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(212, 34)">
+      <rect x="0" y="0" width="328" height="26" rx="13" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+      <circle cx="16" cy="13" r="4" fill="#10B981" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="29" y="17" fill="#94A3B8" font-family="'Segoe UI', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">
+        RESEARCH ARTIFACT · STUDY 1 &amp; STUDY 2
+      </text>
+    </g>
+
+    <!-- Main Title & Subtitle -->
+    <text x="212" y="102" fill="url(#titleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+      Skill Before Explanation
+    </text>
+    <text x="212" y="132" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+      Crop-yield models &amp; SHAP/LIME reliability across 39 wheat/maize panels and Saudi date palm
+    </text>
+
+    <!-- Animated Data Trace Line -->
+    <use href="#tracePath" fill="none" stroke="#1E293B" stroke-width="1.4" />
+    <circle r="3.2" fill="#22D3EE" filter="url(#softGlow)">
+      <animateMotion dur="5.5s" repeatCount="indefinite">
+        <mpath href="#tracePath" />
+      </animateMotion>
+    </circle>
+
+    <!-- 4 Verified Metric Cards -->
+    <!-- Card 1 -->
+    <g transform="translate(48, 192)">
+      <rect x="0" y="0" width="262" height="78" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="0" y="0" width="4.5" height="78" rx="2" fill="#10B981" />
+      <text x="18" y="24" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">STUDY 1 · 39 PANELS RERUN</text>
+      <text x="18" y="50" fill="#F1F5F9" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">39 / 39 Match</text>
+      <text x="18" y="68" fill="#34D399" font-family="'Segoe UI', Arial, sans-serif" font-size="11">892 identical · 70 equal · 0 mismatches</text>
+    </g>
+
+    <!-- Card 2 -->
+    <g transform="translate(328, 192)">
+      <rect x="0" y="0" width="262" height="78" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="0" y="0" width="4.5" height="78" rx="2" fill="#22D3EE" />
+      <text x="18" y="24" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">STUDY 2 · SAUDI DATE PALM</text>
+      <text x="18" y="50" fill="#F1F5F9" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">11 Regions · 143 Rows</text>
+      <text x="18" y="68" fill="#38BDF8" font-family="'Segoe UI', Arial, sans-serif" font-size="11">1999–2011 · 15 predictors · 55 test rows</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(608, 192)">
+      <rect x="0" y="0" width="262" height="78" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="0" y="0" width="4.5" height="78" rx="2" fill="#F59E0B" />
+      <text x="18" y="24" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">ROLLING-ORIGIN BASELINE</text>
+      <text x="18" y="50" fill="#F1F5F9" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">0.632 t/ha RMSE</text>
+      <text x="18" y="68" fill="#FBBF24" font-family="'Segoe UI', Arial, sans-serif" font-size="11">Last-year baseline vs. 0.643 RF / 0.666 Ridge</text>
+    </g>
+
+    <!-- Card 4 -->
+    <g transform="translate(888, 192)">
+      <rect x="0" y="0" width="262" height="78" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="0" y="0" width="4.5" height="78" rx="2" fill="#A78BFA" />
+      <text x="18" y="24" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">SHAP STABILITY (COMMON ANCHOR)</text>
+      <text x="18" y="50" fill="#F1F5F9" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">0.35 Jaccard</text>
+      <text x="18" y="68" fill="#C4B5FD" font-family="'Segoe UI', Arial, sans-serif" font-size="11">18/19 shuffled sets match or exceed real data</text>
+    </g>
+  </g>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="1196" height="296" rx="16" ry="16" fill="none" stroke="#1E293B" stroke-width="1.5" />
+</svg>

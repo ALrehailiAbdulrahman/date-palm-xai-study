@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Skill Before Explanation — Research Repository Footer">
+  <defs>
+    <clipPath id="footClip">
+      <rect x="2" y="2" width="1196" height="96" rx="14" ry="14" />
+    </clipPath>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.2" />
+      <stop offset="40%" stop-color="#6366F1" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#10B981" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="fGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="100" fill="url(#footBg)" />
+    <rect x="0" y="2" width="1200" height="2.5" fill="url(#footLine)" />
+    <circle cx="100" cy="3.2" r="3" fill="#34D399" filter="url(#fGlow)">
+      <animate attributeName="cx" values="60;1140;60" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <text x="600" y="46" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">
+      Skill Before Explanation · Crop-Yield Models &amp; XAI Reliability
+    </text>
+    <text x="600" y="72" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13">
+      MS Thesis &amp; Manuscript Codebase · Abdulrahman Alrehaili (Islamic University of Madinah) · MIT License
+    </text>
+  </g>
+  <rect x="2" y="2" width="1196" height="96" rx="14" ry="14" fill="none" stroke="#1E293B" stroke-width="1.5" />
+</svg>
