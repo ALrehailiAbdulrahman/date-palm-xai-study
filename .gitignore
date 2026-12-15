@@ -1,0 +1,14 @@
+# Manuscripts, thesis, supervisor and admin documents stay local
+Paper/
+
+# Python
+.venv/
+__pycache__/
+.ruff_cache/
+.mypy_cache/
+*.part
+
+# Large regenerable data and rerun outputs (kept locally, not uploaded)
+prepared_data_tables/
+replication_package/
+rerun_39_panels/

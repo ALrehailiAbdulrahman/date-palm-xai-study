@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Skill before explanation: code and results for crop-yield models and the reliability of SHAP and LIME explanations"
+authors:
+  - family-names: Alrehaili
+    given-names: Abdulrahman
+    affiliation: Islamic University of Madinah
+license: MIT
