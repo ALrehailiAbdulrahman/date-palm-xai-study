@@ -12,3 +12,39 @@ __pycache__/
 prepared_data_tables/
 replication_package/
 rerun_39_panels/
+
+# Local revision drafts, manuscript patches, rebuttal/audit tooling, and third-party PDFs
+revision_experiments/patch*.py
+revision_experiments/removed_from_main_*.tex
+revision_experiments/letter/
+revision_experiments/refs/
+revision_experiments/audit_*.py
+revision_experiments/audit_head.md
+revision_experiments/make_audit.py
+revision_experiments/X3_checklist_audit/
+revision_experiments/X4_registered_replication/
+revision_experiments/R2-01/kallenberg*
+
+# Scratch diagnostic scripts, superseded debug outputs, and temporary previews
+revision_experiments/chk_repro.py
+revision_experiments/insp.py
+revision_experiments/insp2.py
+revision_experiments/net_test.py
+revision_experiments/time_explain.py
+revision_experiments/ED-10e/probe.py
+revision_experiments/ED-10e/old_bug/
+revision_experiments/ED-10e/raw/
+revision_experiments/R1-05/partial/
+revision_experiments/R1-05/pooling_alternatives.pkl
+revision_experiments/R1-06/chk.py
+revision_experiments/R1-10/s2series-1.png
+revision_experiments/R1-19/preview-1.png
+
+# Regenerable revision prediction caches, raw ERA5 daily downloads, and run logs
+revision_experiments/**/preds/
+revision_experiments/**/preds_control/
+revision_experiments/**/preds_debug/
+revision_experiments/**/fe_preds/
+revision_experiments/ED-10e/raw_1984_2013/
+revision_experiments/**/log*.txt
+revision_experiments/**/*_log.txt
