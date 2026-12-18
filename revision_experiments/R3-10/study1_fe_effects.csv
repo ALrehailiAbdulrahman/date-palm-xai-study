@@ -1,0 +1,8 @@
+comparison,panels,wins,wins_tier1_wheat,rmse_change_pct,lo,hi
+FE + trend vs. best history baseline (hindsight),39,10,5,3.959,1.21,6.782
+FE + trend + weather vs. best history baseline (hindsight),39,13,6,7.683,3.098,12.47
+FE + trend + weather vs. FE + trend,39,15,6,1.529,0.0987,2.979
+Frozen full model vs. FE + trend,39,19,7,1.517,-0.8531,3.944
+Frozen full model vs. FE + trend + weather,39,23,9,-0.2223,-3.521,3.189
+FE + trend vs. time-only control,39,24,9,-2.768,-4.908,-0.579
+FE + trend vs. linear trend of each region,39,23,11,-1.412,-3.11,0.3162

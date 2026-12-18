@@ -1,0 +1,15 @@
+{
+ "trainsel3": {
+  "recent5_mean": 23741,
+  "linear_trend": 22126,
+  "historical_mean": 3441
+ },
+ "trainsel4": {
+  "recent5_mean": 23316,
+  "linear_trend": 20770,
+  "historical_mean": 3378,
+  "persistence": 1844
+ },
+ "rows_with_last_year_share_min": 0.4888888888888889,
+ "rows_with_last_year_share_mean": 0.9525391177407686
+}

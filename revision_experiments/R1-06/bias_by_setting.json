@@ -1,0 +1,30 @@
+{
+ "enriched__historical_mean__k0.5": {
+  "median_mean_error_pct": -7.00880064660912,
+  "negative_panels": 33
+ },
+ "enriched__historical_mean__k1": {
+  "median_mean_error_pct": -3.0424873828913133,
+  "negative_panels": 29
+ },
+ "enriched__historical_mean__ktuned": {
+  "median_mean_error_pct": -4.076025459348528,
+  "negative_panels": 30
+ },
+ "enriched__linear_trend__k0.5": {
+  "median_mean_error_pct": -0.2643813164992148,
+  "negative_panels": 21
+ },
+ "enriched__linear_trend__ktuned": {
+  "median_mean_error_pct": -0.2653789603153444,
+  "negative_panels": 22
+ },
+ "enriched__hist3__k0.5": {
+  "median_mean_error_pct": -3.2640677911490603,
+  "negative_panels": 30
+ },
+ "enriched__hist3__ktuned": {
+  "median_mean_error_pct": -2.794941217469749,
+  "negative_panels": 30
+ }
+}

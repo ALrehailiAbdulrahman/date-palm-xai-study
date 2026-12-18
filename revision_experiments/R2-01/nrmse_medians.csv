@@ -1,0 +1,34 @@
+crop,method,panels,median_nrmse_pct,q1,q3
+maize,trend,21,22.77,15.83,35.29
+maize,long-run mean,21,24.43,17.95,34.45
+maize,recent-five mean,21,21.36,15.86,29.52
+maize,history ensemble,21,22.11,16.22,31.49
+maize,best of three (hindsight),21,21.27,15.83,28.10
+maize,full model,21,22.83,16.80,32.06
+maize,weather-soil model,21,22.46,16.97,32.23
+maize,time-only control,21,22.44,18.60,32.58
+maize,recombined,21,19.99,15.81,32.70
+maize,full model: reduction vs trend (median %),21,-1.16,-11.30,5.47
+maize,full model beats trend (panels),21,9.00,,
+wheat,trend,18,18.57,14.04,23.82
+wheat,long-run mean,18,19.28,14.02,27.50
+wheat,recent-five mean,18,18.18,13.77,24.25
+wheat,history ensemble,18,18.40,13.86,23.76
+wheat,best of three (hindsight),18,17.59,13.54,23.49
+wheat,full model,18,17.12,13.60,26.07
+wheat,weather-soil model,18,17.15,13.83,26.57
+wheat,time-only control,18,19.37,14.19,25.41
+wheat,recombined,18,17.61,13.32,23.04
+wheat,full model: reduction vs trend (median %),18,7.94,-0.50,16.22
+wheat,full model beats trend (panels),18,13.00,,
+all,trend,39,19.74,14.91,28.56
+all,long-run mean,39,21.45,16.59,30.34
+all,recent-five mean,39,20.54,14.06,29.38
+all,history ensemble,39,20.15,14.14,29.32
+all,best of three (hindsight),39,19.62,13.65,27.43
+all,full model,39,20.92,14.61,28.15
+all,weather-soil model,39,21.09,15.26,29.02
+all,time-only control,39,22.02,14.61,29.06
+all,recombined,39,18.79,13.37,28.41
+all,full model: reduction vs trend (median %),39,3.20,-6.77,10.49
+all,full model beats trend (panels),39,22.00,,
