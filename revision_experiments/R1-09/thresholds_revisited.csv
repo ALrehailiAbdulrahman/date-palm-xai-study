@@ -1,0 +1,15 @@
+factor,soil,distinct_x_values,break_point,p05,p95,supF,p_vs_line,best_break_in_edge_5pct_of_grid,point_outside_refit_range,range_share,refits_with_break_at_grid_edge,established_in_paper,p_holm
+soil_ph,True,11,8.201,8.014,8.198,2.16,0.4587,False,True,0.5945,0,False,
+soil_clay_pct,True,11,24.03,21.77,28.55,59.78,0.0002,False,False,0.5752,0,False,
+soil_soc_g_kg,True,11,5.604,2.869,5.909,10.23,0.0126,False,False,0.5697,0,False,
+fl_tmean,False,55,1.085,0.2824,2.706,30.86,0.0002,False,False,0.5291,0.03333,False,0.0022
+fl_rain,False,52,-1.546,-2.34,0.2746,1.683,0.4943,False,False,0.4363,0.1333,False,0.6931
+fl_wind,False,55,-0.3609,-0.3609,1.697,2.297,0.3465,False,False,0.4342,0.1333,False,0.6931
+fs_tmax,False,55,0.6985,0.4463,1.552,3.489,0.2194,False,False,0.4989,0.1,False,0.6581
+fs_vpd,False,55,0.3768,0.3768,1.654,29.06,0.0018,True,False,0.372,0.2667,False,0.0108
+dv_tmax,False,55,1.166,0.2983,1.659,17.06,0.0012,False,False,0.4442,0.3333,False,0.008398
+dv_vpd,False,55,1.395,1.026,1.746,40.29,0.0002,False,False,0.1994,0,False,0.0022
+dv_rad,False,55,0.773,0.2454,1.86,5.713,0.08078,False,False,0.4799,0.1,False,0.4039
+rp_tmean,False,55,0.5419,0.5522,1.861,41.14,0.0002,False,True,0.245,0.03333,False,0.0022
+rp_rh,False,55,-0.4339,-0.9736,0.7389,38.67,0.0002,False,False,0.5064,0,False,0.0022
+rp_rain,False,35,-1.004,-1.004,-0.3514,4.162,0.1468,True,False,0.1889,0.4,False,0.5871

@@ -1,0 +1,45 @@
+model,year_excluded,sets,rule,n_sets,dv_tmax_passes,fl_rain_passes,either_passes,both_pass,any_factor_passes
+rf,False,known60,paper rule (19 shuffled sets),19,0.5263,1,1,0.5263,
+rf,False,known60,shuffled maximum over 39 sets,19,0.5263,0.4211,0.8421,0.1053,
+rf,False,known60,top-5 share >= 80% and direction >= 90% only,19,0.9474,1,1,0.9474,
+rf,False,known60,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,0.9474,1,1,0.9474,
+rf,False,known90,paper rule (19 shuffled sets),19,0.8421,1,1,0.8421,
+rf,False,known90,shuffled maximum over 39 sets,19,0.8421,0.8421,1,0.6842,
+rf,False,known90,top-5 share >= 80% and direction >= 90% only,19,1,1,1,1,
+rf,False,known90,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,1,1,1,1,
+rf,False,shuffled,paper rule (other shuffled sets),39,,,,,0.1026
+rf,False,shuffled,top-5 share >= 80% and direction >= 90% only,39,,,,,0.7949
+rf,False,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",15,,,,,0.3333
+rf,True,known60,paper rule (19 shuffled sets),19,0.6316,1,1,0.6316,
+rf,True,known60,shuffled maximum over 39 sets,19,0.6316,0.5263,0.8421,0.3158,
+rf,True,known60,top-5 share >= 80% and direction >= 90% only,19,0.9474,1,1,0.9474,
+rf,True,known60,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,0.9474,1,1,0.9474,
+rf,True,known90,paper rule (19 shuffled sets),19,0.9474,1,1,0.9474,
+rf,True,known90,shuffled maximum over 39 sets,19,0.9474,0.9474,1,0.8947,
+rf,True,known90,top-5 share >= 80% and direction >= 90% only,19,1,1,1,1,
+rf,True,known90,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,1,1,1,1,
+rf,True,shuffled,paper rule (other shuffled sets),39,,,,,0.1026
+rf,True,shuffled,top-5 share >= 80% and direction >= 90% only,39,,,,,0.7949
+rf,True,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",14,,,,,0.2857
+ridge,False,known60,paper rule (19 shuffled sets),19,0.6842,0,0.6842,0,
+ridge,False,known60,shuffled maximum over 39 sets,19,0.6842,0,0.6842,0,
+ridge,False,known60,top-5 share >= 80% and direction >= 90% only,19,1,0.9474,1,0.9474,
+ridge,False,known60,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,0.6842,0.6842,0.9474,0.4211,
+ridge,False,known90,paper rule (19 shuffled sets),19,1,0,1,0,
+ridge,False,known90,shuffled maximum over 39 sets,19,1,0,1,0,
+ridge,False,known90,top-5 share >= 80% and direction >= 90% only,19,1,1,1,1,
+ridge,False,known90,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,1,0.9474,1,0.9474,
+ridge,False,shuffled,paper rule (other shuffled sets),39,,,,,0.2308
+ridge,False,shuffled,top-5 share >= 80% and direction >= 90% only,39,,,,,0.8462
+ridge,False,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",15,,,,,0.2667
+ridge,True,known60,paper rule (19 shuffled sets),19,0.6842,0,0.6842,0,
+ridge,True,known60,shuffled maximum over 39 sets,19,0.6842,0,0.6842,0,
+ridge,True,known60,top-5 share >= 80% and direction >= 90% only,19,1,1,1,1,
+ridge,True,known60,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,0.6842,0.8421,0.9474,0.5789,
+ridge,True,known90,paper rule (19 shuffled sets),19,1,0,1,0,
+ridge,True,known90,shuffled maximum over 39 sets,19,1,0,1,0,
+ridge,True,known90,top-5 share >= 80% and direction >= 90% only,19,1,1,1,1,
+ridge,True,known90,"calibrated: permutation p <= 0.05 over 39 shuffled sets, plus the two conditions",19,1,1,1,1,
+ridge,True,shuffled,paper rule (other shuffled sets),39,,,,,0.1795
+ridge,True,shuffled,top-5 share >= 80% and direction >= 90% only,39,,,,,0.8718
+ridge,True,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",14,,,,,0.2857

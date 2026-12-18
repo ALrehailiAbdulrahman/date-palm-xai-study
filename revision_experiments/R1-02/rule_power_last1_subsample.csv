@@ -1,0 +1,13 @@
+model,year_excluded,sets,rule,n_sets,any_factor_passes
+rf,False,shuffled,paper rule (other shuffled sets),19,0.2632
+rf,False,shuffled,top-5 share >= 80% and direction >= 90% only,19,0.9474
+rf,False,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",15,0.2667
+rf,True,shuffled,paper rule (other shuffled sets),19,0.2632
+rf,True,shuffled,top-5 share >= 80% and direction >= 90% only,19,0.9474
+rf,True,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",14,0.2143
+ridge,False,shuffled,paper rule (other shuffled sets),19,0.1053
+ridge,False,shuffled,top-5 share >= 80% and direction >= 90% only,19,1
+ridge,False,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",15,0.2
+ridge,True,shuffled,paper rule (other shuffled sets),19,0.05263
+ridge,True,shuffled,top-5 share >= 80% and direction >= 90% only,19,1
+ridge,True,factors,"share of factors whose shuffled maximum (39 sets) is below 80%, so that condition 3 can be met",14,0.2143

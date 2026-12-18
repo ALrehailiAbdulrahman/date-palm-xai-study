@@ -1,0 +1,5 @@
+model,year_excluded,real,real_lo,real_hi,shuffled_median,shuffled_min,shuffled_max,shuffled_n_at_least_real,shuffled_n,known60_median,known60_min,known60_max,known60_n_at_least_real,known60_n,known90_median,known90_min,known90_max,known90_n_at_least_real,known90_n
+rf,True,0.3497,0.3039,0.3999,0.4251,0.3373,0.5795,38,39,0.5647,0.4822,0.6856,19,19,0.5581,0.4656,0.6352,19,19
+rf,False,0.3428,0.2997,0.3903,0.4114,0.315,0.5611,37,39,0.5476,0.4581,0.6657,19,19,0.5308,0.4481,0.6336,19,19
+ridge,True,0.3544,0.317,0.4022,0.4479,0.3146,0.6234,36,39,0.5241,0.4295,0.6874,19,19,0.5716,0.451,0.6415,19,19
+ridge,False,0.3376,0.303,0.3776,0.4322,0.3071,0.6892,36,39,0.5934,0.4887,0.7181,19,19,0.636,0.5477,0.7497,19,19
