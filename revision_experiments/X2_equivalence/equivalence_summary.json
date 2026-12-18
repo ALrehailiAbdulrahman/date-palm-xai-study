@@ -1,0 +1,94 @@
+{
+ "deltas": [
+  0.05,
+  0.03
+ ],
+ "primary": [
+  {
+   "comparison": "H2: full vs best history baseline, hindsight",
+   "panels": 39,
+   "effect_pct": 5.612215109372154,
+   "ci90_lo_pct": 1.9699500639028589,
+   "ci90_hi_pct": 9.384578234257335,
+   "verdict_5pct": "inconclusive",
+   "non_inferior_5pct": false,
+   "verdict_3pct": "inconclusive",
+   "non_inferior_3pct": false
+  },
+  {
+   "comparison": "Full vs history baseline chosen on training seasons",
+   "panels": 39,
+   "effect_pct": 1.3233453696533948,
+   "ci90_lo_pct": -4.191473420223102,
+   "ci90_hi_pct": 7.15560173393881,
+   "verdict_5pct": "inconclusive",
+   "non_inferior_5pct": false,
+   "verdict_3pct": "inconclusive",
+   "non_inferior_3pct": false
+  },
+  {
+   "comparison": "Full vs baseline chosen on training seasons, incl. persistence",
+   "panels": 39,
+   "effect_pct": 2.8971169407086217,
+   "ci90_lo_pct": -3.60024102819988,
+   "ci90_hi_pct": 9.832397794761327,
+   "verdict_5pct": "inconclusive",
+   "non_inferior_5pct": false,
+   "verdict_3pct": "inconclusive",
+   "non_inferior_3pct": false
+  },
+  {
+   "comparison": "Full vs persistence",
+   "panels": 39,
+   "effect_pct": -2.992251655116096,
+   "ci90_lo_pct": -13.163154997698046,
+   "ci90_hi_pct": 8.36993488990605,
+   "verdict_5pct": "inconclusive",
+   "non_inferior_5pct": false,
+   "verdict_3pct": "inconclusive",
+   "non_inferior_3pct": false
+  },
+  {
+   "comparison": "H1b: full vs time-only control",
+   "panels": 39,
+   "effect_pct": -1.2356584644251822,
+   "ci90_lo_pct": -2.7980017744882013,
+   "ci90_hi_pct": 0.35179664028259783,
+   "verdict_5pct": "equivalent",
+   "non_inferior_5pct": true,
+   "verdict_3pct": "equivalent",
+   "non_inferior_3pct": true
+  },
+  {
+   "comparison": "Full vs time-and-soil control",
+   "panels": 39,
+   "effect_pct": 1.0692202002307472,
+   "ci90_lo_pct": -1.534343191277332,
+   "ci90_hi_pct": 3.7416252828755603,
+   "verdict_5pct": "equivalent",
+   "non_inferior_5pct": true,
+   "verdict_3pct": "inconclusive",
+   "non_inferior_3pct": false
+  }
+ ],
+ "agreement_across_estimators_5pct": {
+  "Full vs baseline chosen on training seasons, incl. persistence": [
+   "inconclusive"
+  ],
+  "Full vs history baseline chosen on training seasons": [
+   "inconclusive"
+  ],
+  "Full vs persistence": [
+   "inconclusive"
+  ],
+  "Full vs time-and-soil control": [
+   "equivalent"
+  ],
+  "H1b: full vs time-only control": [
+   "equivalent"
+  ],
+  "H2: full vs best history baseline, hindsight": [
+   "inconclusive"
+  ]
+ }
+}

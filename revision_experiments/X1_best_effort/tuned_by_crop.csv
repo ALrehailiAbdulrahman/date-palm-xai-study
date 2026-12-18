@@ -1,0 +1,9 @@
+crop,comparison,panels,wins_all,RE,RE_country_clustered
+wheat,PRIMARY: tuned vs baseline chosen on training seasons (history + persistence),18,11,-3.3 (-7.4 to +1.1),-3.3 (-7.6 to +1.2)
+wheat,Tuned vs baseline chosen on training seasons (history only),18,13,-9.0 (-13.5 to -4.3),-9.0 (-14.0 to -3.7)
+wheat,"Tuned vs best history baseline, hindsight (H2)",18,10,-2.8 (-8.9 to +3.7),-2.8 (-10.6 to +5.6)
+wheat,"WEATHER SKILL (primary): tuned vs tuned control without weather, soil, satellite",18,13,-0.7 (-3.0 to +1.6),-0.7 (-3.0 to +1.7)
+maize,PRIMARY: tuned vs baseline chosen on training seasons (history + persistence),21,13,-3.8 (-7.0 to -0.5),-3.8 (-8.0 to +0.5)
+maize,Tuned vs baseline chosen on training seasons (history only),21,12,-4.1 (-7.5 to -0.5),-4.1 (-8.7 to +0.8)
+maize,"Tuned vs best history baseline, hindsight (H2)",21,10,-2.8 (-7.0 to +1.5),-2.8 (-8.2 to +2.9)
+maize,"WEATHER SKILL (primary): tuned vs tuned control without weather, soil, satellite",21,8,-0.5 (-3.4 to +2.4),-0.5 (-3.5 to +2.6)

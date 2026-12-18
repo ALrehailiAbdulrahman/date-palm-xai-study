@@ -1,0 +1,401 @@
+{
+ "shares": {
+  "anchor": {
+   "hist3": 0.479,
+   "persistence": 0.407,
+   "linear_trend": 0.113
+  },
+  "learner": {
+   "ridge": 0.361,
+   "hgb_reg": 0.253,
+   "hgb_frozen": 0.237,
+   "none": 0.149
+  },
+  "lag": {
+   "1": 0.567,
+   "0": 0.433
+  },
+  "k": {
+   "1.0": 0.51,
+   "0.5": 0.34,
+   "0.0": 0.149
+  },
+  "control_choices": {
+   "anchor": {
+    "hist3": 0.598,
+    "persistence": 0.33,
+    "linear_trend": 0.072
+   },
+   "learner": {
+    "ridge": 0.381,
+    "none": 0.247,
+    "hgb_frozen": 0.201,
+    "hgb_reg": 0.17
+   },
+   "lag": {
+    "0": 0.541,
+    "1": 0.459
+   },
+   "k": {
+    "1.0": 0.526,
+    "0.0": 0.247,
+    "0.5": 0.227
+   }
+  },
+  "no_correction": 0.14948453608247422,
+  "folds": 194
+ },
+ "bias": {
+  "tuned": {
+   "median_mean_error_pct": -1.1965619743215385,
+   "negative_panels": 24
+  },
+  "enriched": {
+   "median_mean_error_pct": -7.00880065823814,
+   "negative_panels": 33
+  },
+  "trainsel4": {
+   "median_mean_error_pct": -1.8814614883130187,
+   "negative_panels": 27
+  },
+  "persistence": {
+   "median_mean_error_pct": -1.1752955466887434,
+   "negative_panels": 27
+  },
+  "historical_mean": {
+   "median_mean_error_pct": -9.036348433011508,
+   "negative_panels": 32
+  },
+  "tuned_ctrl": {
+   "median_mean_error_pct": -1.1402990884003825,
+   "negative_panels": 26
+  }
+ },
+ "primary": {
+  "comparison": "PRIMARY: tuned vs baseline chosen on training seasons (history + persistence)",
+  "panels": 39,
+  "wins_all": 24,
+  "wins_tier1_wheat": "9/15",
+  "RE": [
+   -3.5425530044873366,
+   -5.996399267815256,
+   -1.0246521577482737
+  ],
+  "RE_country_clustered": [
+   -3.5425530044873366,
+   -6.58822188936965,
+   -0.39758080749641156
+  ],
+  "three_level": [
+   -3.5510474695375827,
+   -6.819717012239412,
+   -0.16771632422192262
+  ],
+  "ci90_lo": -6.076636569505,
+  "ci90_hi": -0.940099022568619,
+  "verdict_5pct": "inconclusive",
+  "verdict_3pct": "inconclusive"
+ },
+ "comparisons": [
+  {
+   "comparison": "PRIMARY: tuned vs baseline chosen on training seasons (history + persistence)",
+   "panels": 39,
+   "wins_all": 24,
+   "wins_tier1_wheat": "9/15",
+   "RE": [
+    -3.5425530044873366,
+    -5.996399267815256,
+    -1.0246521577482737
+   ],
+   "RE_country_clustered": [
+    -3.5425530044873366,
+    -6.58822188936965,
+    -0.39758080749641156
+   ],
+   "three_level": [
+    -3.5510474695375827,
+    -6.819717012239412,
+    -0.16771632422192262
+   ],
+   "ci90_lo": -6.076636569505,
+   "ci90_hi": -0.940099022568619,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "inconclusive"
+  },
+  {
+   "comparison": "Tuned vs baseline chosen on training seasons (history only)",
+   "panels": 39,
+   "wins_all": 25,
+   "wins_tier1_wheat": "11/15",
+   "RE": [
+    -6.034609507993305,
+    -8.723139052630103,
+    -3.2668902208811135
+   ],
+   "RE_country_clustered": [
+    -6.034609507993305,
+    -9.846032569762697,
+    -2.0620515991410238
+   ],
+   "three_level": [
+    -6.064452810303389,
+    -10.280479090986272,
+    -1.6503104739470142
+   ],
+   "ci90_lo": -9.208311665013525,
+   "ci90_hi": -2.749967841352874,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "inconclusive"
+  },
+  {
+   "comparison": "Tuned vs best history baseline, hindsight (H2)",
+   "panels": 39,
+   "wins_all": 20,
+   "wins_tier1_wheat": "9/15",
+   "RE": [
+    -2.700219017233163,
+    -6.093081968692804,
+    0.8152282895510732
+   ],
+   "RE_country_clustered": [
+    -2.700219017233163,
+    -7.672388855469203,
+    2.5397198295778356
+   ],
+   "three_level": [
+    -1.696330871988183,
+    -7.286277649737249,
+    4.230648053602137
+   ],
+   "ci90_lo": -6.844292348554637,
+   "ci90_hi": 1.628205270227534,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "inconclusive"
+  },
+  {
+   "comparison": "Tuned vs persistence",
+   "panels": 39,
+   "wins_all": 30,
+   "wins_tier1_wheat": "11/15",
+   "RE": [
+    -9.957320676331138,
+    -14.838097701827646,
+    -4.79681781416641
+   ],
+   "RE_country_clustered": [
+    -9.957320676331138,
+    -14.91522831324451,
+    -4.710514713091407
+   ],
+   "three_level": [
+    -9.551795653449613,
+    -14.617670739864474,
+    -4.185353803237879
+   ],
+   "ci90_lo": -14.090953832992703,
+   "ci90_hi": -5.624792015223701,
+   "verdict_5pct": "superior (tuned better)",
+   "verdict_3pct": "superior (tuned better)"
+  },
+  {
+   "comparison": "Tuned vs long-run-mean anchor (H1)",
+   "panels": 39,
+   "wins_all": 30,
+   "wins_tier1_wheat": "11/15",
+   "RE": [
+    -16.23058555710979,
+    -21.936848388779506,
+    -10.107206136729163
+   ],
+   "RE_country_clustered": [
+    -16.23058555710979,
+    -24.031372413074347,
+    -7.628780208313302
+   ],
+   "three_level": [
+    -15.540401110120794,
+    -23.835068907271374,
+    -6.3424105779791855
+   ],
+   "ci90_lo": -22.756717278900652,
+   "ci90_hi": -9.153073912692589,
+   "verdict_5pct": "superior (tuned better)",
+   "verdict_3pct": "superior (tuned better)"
+  },
+  {
+   "comparison": "Tuned vs time-only control (frozen settings)",
+   "panels": 39,
+   "wins_all": 30,
+   "wins_tier1_wheat": "12/15",
+   "RE": [
+    -9.588913559758272,
+    -14.411884408776753,
+    -4.494163765149029
+   ],
+   "RE_country_clustered": [
+    -9.588913559758272,
+    -15.93849370374134,
+    -2.759718312724657
+   ],
+   "three_level": [
+    -9.005615560738644,
+    -15.78684846799282,
+    -1.6783263795431047
+   ],
+   "ci90_lo": -14.88999998752083,
+   "ci90_hi": -3.9576483361962955,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "superior (tuned better)"
+  },
+  {
+   "comparison": "Tuned vs frozen full model",
+   "panels": 39,
+   "wins_all": 24,
+   "wins_tier1_wheat": "9/15",
+   "RE": [
+    -7.0276520601445736,
+    -12.29561471984253,
+    -1.4432692979018724
+   ],
+   "RE_country_clustered": [
+    -7.0276520601445736,
+    -13.916374326993742,
+    0.41233061306853447
+   ],
+   "three_level": [
+    -6.582381934697956,
+    -13.881189512148639,
+    1.335019789035874
+   ],
+   "ci90_lo": -12.780845608733538,
+   "ci90_hi": -0.8949634770240689,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "inconclusive"
+  },
+  {
+   "comparison": "Frozen full model vs baseline chosen on training seasons (reference, R1-06)",
+   "panels": 39,
+   "wins_all": 19,
+   "wins_tier1_wheat": "10/15",
+   "RE": [
+    2.8971169407086217,
+    -2.611832279785342,
+    8.717690480916328
+   ],
+   "RE_country_clustered": [
+    2.8971169407086217,
+    -4.881598216153704,
+    11.31196988328671
+   ],
+   "three_level": [
+    2.814365030952848,
+    -6.462610650668088,
+    13.01142495264138
+   ],
+   "ci90_lo": -3.60024102819988,
+   "ci90_hi": 9.832397794761327,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "inconclusive"
+  },
+  {
+   "comparison": "WEATHER SKILL (primary): tuned vs tuned control without weather, soil, satellite",
+   "panels": 39,
+   "wins_all": 21,
+   "wins_tier1_wheat": "11/15",
+   "RE": [
+    -0.6547906684640448,
+    -2.5407288566502206,
+    1.2676423837605366
+   ],
+   "RE_country_clustered": [
+    -0.6547906684640448,
+    -2.5252006614668976,
+    1.2515099707947286
+   ],
+   "three_level": [
+    -0.6548853217290262,
+    -2.6394314790709084,
+    1.3701127712419492
+   ],
+   "ci90_lo": -2.209307444136732,
+   "ci90_hi": 0.9244372769804388,
+   "verdict_5pct": "equivalent",
+   "verdict_3pct": "equivalent"
+  },
+  {
+   "comparison": "Tuned control vs baseline chosen on training seasons (history + persistence)",
+   "panels": 39,
+   "wins_all": 20,
+   "wins_tier1_wheat": "7/15",
+   "RE": [
+    -2.1384856439264466,
+    -4.476032465536717,
+    0.25626279194097545
+   ],
+   "RE_country_clustered": [
+    -2.1384856439264466,
+    -4.663852167168625,
+    0.4537755066075011
+   ],
+   "three_level": [
+    -1.996583972969368,
+    -4.58623444543218,
+    0.6633528940251932
+   ],
+   "ci90_lo": -4.238610118622055,
+   "ci90_hi": 0.00769625343897129,
+   "verdict_5pct": "equivalent",
+   "verdict_3pct": "inconclusive"
+  },
+  {
+   "comparison": "Tuned control vs best history baseline, hindsight (H2)",
+   "panels": 39,
+   "wins_all": 15,
+   "wins_tier1_wheat": "7/15",
+   "RE": [
+    1.914089008521147,
+    -1.8554186947758788,
+    5.828374835441963
+   ],
+   "RE_country_clustered": [
+    1.914089008521147,
+    -2.635525107481884,
+    6.676295947803745
+   ],
+   "three_level": [
+    2.944860042802633,
+    -2.2789732773790483,
+    8.447941703615225
+   ],
+   "ci90_lo": -1.8756473303973564,
+   "ci90_hi": 5.8501916788118,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "inconclusive"
+  },
+  {
+   "comparison": "Tuned control vs persistence",
+   "panels": 39,
+   "wins_all": 28,
+   "wins_tier1_wheat": "10/15",
+   "RE": [
+    -6.5866752231860115,
+    -10.860403071160674,
+    -2.1080468557134413
+   ],
+   "RE_country_clustered": [
+    -6.5866752231860115,
+    -12.675766498947272,
+    -0.0729935321638564
+   ],
+   "three_level": [
+    -5.814529838756222,
+    -12.483827614969755,
+    1.3630115182222236
+   ],
+   "ci90_lo": -11.667995590009461,
+   "ci90_hi": -1.2130506474548497,
+   "verdict_5pct": "inconclusive",
+   "verdict_3pct": "inconclusive"
+  }
+ ]
+}

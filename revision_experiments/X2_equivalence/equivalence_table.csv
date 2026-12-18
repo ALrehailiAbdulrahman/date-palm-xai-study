@@ -1,0 +1,25 @@
+comparison,estimator,panels,effect_pct,ci90_lo_pct,ci90_hi_pct,verdict_5pct,non_inferior_5pct,verdict_3pct,non_inferior_3pct
+"H2: full vs best history baseline, hindsight",RE (DerSimonian-Laird),39,5.61,2.77,8.53,inconclusive,False,inconclusive,False
+"H2: full vs best history baseline, hindsight","RE, country-clustered (primary)",39,5.61,1.97,9.38,inconclusive,False,inconclusive,False
+"H2: full vs best history baseline, hindsight",Three-level (panel in country),39,6.24,1.85,10.83,inconclusive,False,inconclusive,False
+"H2: full vs best history baseline, hindsight",Country bootstrap,39,5.61,1.84,10.30,inconclusive,False,inconclusive,False
+Full vs history baseline chosen on training seasons,RE (DerSimonian-Laird),39,1.32,-4.76,7.79,inconclusive,False,inconclusive,False
+Full vs history baseline chosen on training seasons,"RE, country-clustered (primary)",39,1.32,-4.19,7.16,inconclusive,False,inconclusive,False
+Full vs history baseline chosen on training seasons,Three-level (panel in country),39,0.48,-5.06,6.35,inconclusive,False,inconclusive,False
+Full vs history baseline chosen on training seasons,Country bootstrap,39,1.32,-3.73,6.47,inconclusive,False,inconclusive,False
+"Full vs baseline chosen on training seasons, incl. persistence",RE (DerSimonian-Laird),39,2.90,-1.75,7.76,inconclusive,False,inconclusive,False
+"Full vs baseline chosen on training seasons, incl. persistence","RE, country-clustered (primary)",39,2.90,-3.60,9.83,inconclusive,False,inconclusive,False
+"Full vs baseline chosen on training seasons, incl. persistence",Three-level (panel in country),39,2.81,-4.94,11.21,inconclusive,False,inconclusive,False
+"Full vs baseline chosen on training seasons, incl. persistence",Country bootstrap,39,2.90,-2.92,10.54,inconclusive,False,inconclusive,False
+Full vs persistence,RE (DerSimonian-Laird),39,-2.99,-13.68,9.02,inconclusive,False,inconclusive,False
+Full vs persistence,"RE, country-clustered (primary)",39,-2.99,-13.16,8.37,inconclusive,False,inconclusive,False
+Full vs persistence,Three-level (panel in country),39,-2.84,-13.36,8.95,inconclusive,False,inconclusive,False
+Full vs persistence,Country bootstrap,39,-2.99,-11.40,7.68,inconclusive,False,inconclusive,False
+H1b: full vs time-only control,RE (DerSimonian-Laird),39,-1.24,-2.61,0.16,equivalent,True,equivalent,True
+H1b: full vs time-only control,"RE, country-clustered (primary)",39,-1.24,-2.80,0.35,equivalent,True,equivalent,True
+H1b: full vs time-only control,Three-level (panel in country),39,-1.53,-3.19,0.16,equivalent,True,inconclusive,True
+H1b: full vs time-only control,Country bootstrap,39,-1.24,-3.08,0.46,equivalent,True,inconclusive,True
+Full vs time-and-soil control,RE (DerSimonian-Laird),39,1.07,-1.08,3.26,equivalent,True,inconclusive,False
+Full vs time-and-soil control,"RE, country-clustered (primary)",39,1.07,-1.53,3.74,equivalent,True,inconclusive,False
+Full vs time-and-soil control,Three-level (panel in country),39,0.72,-1.88,3.38,equivalent,True,inconclusive,False
+Full vs time-and-soil control,Country bootstrap,39,1.07,-1.39,3.63,equivalent,True,inconclusive,False

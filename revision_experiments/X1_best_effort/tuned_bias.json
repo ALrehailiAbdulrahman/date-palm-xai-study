@@ -1,0 +1,26 @@
+{
+ "tuned": {
+  "median_mean_error_pct": -1.1965619743215385,
+  "negative_panels": 24
+ },
+ "enriched": {
+  "median_mean_error_pct": -7.00880065823814,
+  "negative_panels": 33
+ },
+ "trainsel4": {
+  "median_mean_error_pct": -1.8814614883130187,
+  "negative_panels": 27
+ },
+ "persistence": {
+  "median_mean_error_pct": -1.1752955466887434,
+  "negative_panels": 27
+ },
+ "historical_mean": {
+  "median_mean_error_pct": -9.036348433011508,
+  "negative_panels": 32
+ },
+ "tuned_ctrl": {
+  "median_mean_error_pct": -1.1402990884003825,
+  "negative_panels": 26
+ }
+}
