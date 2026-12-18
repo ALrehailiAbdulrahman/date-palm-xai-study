@@ -1,0 +1,38 @@
+{
+ "regions|baselines+year_soil": {
+  "rf": false,
+  "ridge": false,
+  "xgb": false,
+  "svr": false
+ },
+ "regions|baselines+year_soil+year": {
+  "rf": false,
+  "ridge": false,
+  "xgb": false,
+  "svr": false
+ },
+ "years|baselines+year_soil": {
+  "rf": false,
+  "ridge": false,
+  "xgb": false,
+  "svr": false
+ },
+ "years|baselines+year_soil+year": {
+  "rf": false,
+  "ridge": false,
+  "xgb": false,
+  "svr": false
+ },
+ "two_way|baselines+year_soil": {
+  "rf": false,
+  "ridge": false,
+  "xgb": false,
+  "svr": false
+ },
+ "two_way|baselines+year_soil+year": {
+  "rf": false,
+  "ridge": false,
+  "xgb": false,
+  "svr": false
+ }
+}

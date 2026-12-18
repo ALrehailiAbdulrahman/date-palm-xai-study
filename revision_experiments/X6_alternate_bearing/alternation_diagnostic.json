@@ -1,0 +1,17 @@
+{
+ "n_pairs": 66,
+ "corr_successive_changes_raw": -0.047179507737383095,
+ "corr_within_region": -0.2297554009119727,
+ "region_bootstrap_95": [
+  -0.3040400524777746,
+  -0.1332371344895348
+ ],
+ "within_corr_observed": -0.2297554009119727,
+ "permutation_null_mean": -0.16418753050169665,
+ "permutation_null_95": [
+  -0.37019105737908936,
+  0.061268062182889264
+ ],
+ "permutation_p_one_sided_le": 0.2964,
+ "note": "negative = a rise tends to be followed by a fall (alternation). The within-region value must be judged against the permutation null, not against zero"
+}

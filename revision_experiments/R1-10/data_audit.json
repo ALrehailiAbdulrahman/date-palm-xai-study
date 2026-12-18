@@ -1,0 +1,47 @@
+{
+ "region_years": 143,
+ "year_to_year_changes": 132,
+ "share_abs_change_le_0.0pct": 0.0,
+ "share_abs_change_le_0.5pct": 0.045454545454545456,
+ "share_abs_change_le_1.0pct": 0.08333333333333333,
+ "share_abs_change_le_2.0pct": 0.19696969696969696,
+ "n_exact_zero_yield_change": 0,
+ "n_identical_production": 0,
+ "n_identical_area": 0,
+ "share_area_changed_but_yield_within_0.5pct": 0.045454545454545456,
+ "share_production_multiple_of_10t": 0.0979020979020979,
+ "share_area_multiple_of_10ha": 0.11188811188811189,
+ "median_abs_change_pct": 5.672165289440412,
+ "n_abs_change_gt_40pct": 2,
+ "lag1_autocorr_of_yield_within_region_mean": 0.7649087246645556,
+ "lag1_autocorr_of_changes_within_region_mean": -0.07982616405339572,
+ "yield_range": [
+  3.17926,
+  12.0074
+ ],
+ "fewsnet_date_rows_metadata": {
+  "status": [
+   "Collected"
+  ],
+  "collection_status": [
+   "Published"
+  ],
+  "document_type": [
+   "crop_final"
+  ],
+  "data_usage_policy": [
+   "Public"
+  ],
+  "collection_schedule": [
+   "Ad Hoc"
+  ],
+  "indicator": [
+   "Area Harvested",
+   "Quantity Produced",
+   "Yield"
+  ],
+  "rows": 624,
+  "columns_with_any_estimation_flag": []
+ },
+ "area_1999_over_1998_all_regions": 1.3235789080029918
+}
