@@ -1,0 +1,81 @@
+design,anchor,method,rmse,rule_without_year_only_control,rule_with_year_only_control
+levels,free,baseline_all,1.4397,,
+levels,free,baseline_last5,1.1365,,
+levels,free,baseline_last1,0.63177,,
+levels,free,baseline_trend,1.4244,,
+levels,free,rf_year,0.63783,,
+levels,free,rf_year_soil,0.67143,,
+levels,free,rf_full,0.64735,,
+levels,free,xgb_year,0.63882,,
+levels,free,xgb_year_soil,0.65079,,
+levels,free,xgb_full,0.6439,,
+levels,free,ridge_year,0.63761,,
+levels,free,ridge_year_soil,0.63388,,
+levels,free,ridge_full,0.66532,,
+levels,free,svr_year,0.63571,,
+levels,free,svr_year_soil,0.67376,,
+levels,free,svr_full,0.64497,,
+levels,free,rf_climate_skill,,False,False
+levels,free,xgb_climate_skill,,False,False
+levels,free,ridge_climate_skill,,False,False
+levels,free,svr_climate_skill,,False,False
+levels,last year,baseline_all,1.4397,,
+levels,last year,baseline_last5,1.1365,,
+levels,last year,baseline_last1,0.63177,,
+levels,last year,baseline_trend,1.4244,,
+levels,last year,rf_year,0.63783,,
+levels,last year,rf_year_soil,0.67143,,
+levels,last year,rf_full,0.64735,,
+levels,last year,xgb_year,0.63882,,
+levels,last year,xgb_year_soil,0.65079,,
+levels,last year,xgb_full,0.6439,,
+levels,last year,ridge_year,0.63761,,
+levels,last year,ridge_year_soil,0.63388,,
+levels,last year,ridge_full,0.66532,,
+levels,last year,svr_year,0.63571,,
+levels,last year,svr_year_soil,0.62684,,
+levels,last year,svr_full,0.64497,,
+levels,last year,rf_climate_skill,,False,False
+levels,last year,xgb_climate_skill,,False,False
+levels,last year,ridge_climate_skill,,False,False
+levels,last year,svr_climate_skill,,False,False
+diff,free,baseline_all,1.4397,,
+diff,free,baseline_last5,1.1365,,
+diff,free,baseline_last1,0.63177,,
+diff,free,baseline_trend,1.4244,,
+diff,free,rf_year,0.63783,,
+diff,free,rf_year_soil,0.67143,,
+diff,free,rf_full,0.65089,,
+diff,free,xgb_year,0.63882,,
+diff,free,xgb_year_soil,0.65079,,
+diff,free,xgb_full,0.65453,,
+diff,free,ridge_year,0.63761,,
+diff,free,ridge_year_soil,0.63388,,
+diff,free,ridge_full,0.64545,,
+diff,free,svr_year,0.63571,,
+diff,free,svr_year_soil,0.67376,,
+diff,free,svr_full,0.6419,,
+diff,free,rf_climate_skill,,False,False
+diff,free,xgb_climate_skill,,False,False
+diff,free,ridge_climate_skill,,False,False
+diff,free,svr_climate_skill,,False,False
+diff,last year,baseline_all,1.4397,,
+diff,last year,baseline_last5,1.1365,,
+diff,last year,baseline_last1,0.63177,,
+diff,last year,baseline_trend,1.4244,,
+diff,last year,rf_year,0.63783,,
+diff,last year,rf_year_soil,0.67143,,
+diff,last year,rf_full,0.65089,,
+diff,last year,xgb_year,0.63882,,
+diff,last year,xgb_year_soil,0.65079,,
+diff,last year,xgb_full,0.65453,,
+diff,last year,ridge_year,0.63761,,
+diff,last year,ridge_year_soil,0.63388,,
+diff,last year,ridge_full,0.64545,,
+diff,last year,svr_year,0.63571,,
+diff,last year,svr_year_soil,0.62684,,
+diff,last year,svr_full,0.6419,,
+diff,last year,rf_climate_skill,,False,False
+diff,last year,xgb_climate_skill,,False,False
+diff,last year,ridge_climate_skill,,False,False
+diff,last year,svr_climate_skill,,False,False
