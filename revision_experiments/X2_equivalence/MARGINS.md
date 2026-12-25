@@ -31,3 +31,6 @@ Addendum (2026-12-18, written before the result was computed): the abstract and 
 time-and-soil control (+1.1%, 95% CI -1.5 to +3.7). That comparison is added with the same margins and rule. Its panel effects
 come from rerun_39_panels/research/robustness20261008/results/checks/e8_panel_log_ratios.csv ('enriched vs time_soil',
 39 panels, year-jackknife SE), which reproduces +1.1 (-1.5 to +3.7) with the DerSimonian-Laird estimator.
+
+Correction (2026-12-25, after the results were known): the lower primary margin above is misprinted. ln(1/1.05) is -4.76% in percent
+change, not -4.88%. `equivalence.py` always used ln(1/1.05), so no result or verdict changes. The strict margin is [-2.91%, +3.00%].
