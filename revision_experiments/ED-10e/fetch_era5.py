@@ -100,5 +100,5 @@ if __name__ == "__main__":
         j = z.join(nasa, rsuffix="_nasa", how="inner")
         for c in WEATHER:
             rows.append({"source": k, "variable": c, "corr_with_nasa_power": float(np.corrcoef(j[c], j[c + "_nasa"])[0, 1])})
-    pd.DataFrame(rows).to_csv(OUT / "correlation_with_nasa.csv", index=False, float_format="%.3f")
+    pd.DataFrame(rows).to_csv(OUT / "correlation_with_nasa.csv", index=False, float_format="%.6g")  # the paper rounds once, from these digits
     print(pd.DataFrame(rows).pivot(index="variable", columns="source", values="corr_with_nasa_power").round(2))
