@@ -49,7 +49,7 @@ for k, nm in names.items():
         v = intervals(p[f"{k}_full"], p[ref])
         rows.append({"model": nm, "reference": rn, **v})
 t = pd.DataFrame(rows)
-t.to_csv(OUT / "intervals_two_way.csv", index=False, float_format="%.4f")
+t.to_csv(OUT / "intervals_two_way.csv", index=False, float_format="%.6g")  # the paper rounds once, from these digits
 # the rule with each kind of interval; skill = better than all four baselines, interval above 0 and >=4 years
 def rule(kind, controls):
     res = {}
@@ -139,6 +139,6 @@ for label, pr in fe.items():
     v = intervals(p["m"], p["last1"])
     res.append({"method": label, "rmse": rmse(test.y.to_numpy(), pr.to_numpy()), **{"vs_last1_" + k: x for k, x in v.items()}})
 fe_t = pd.DataFrame(res)
-fe_t.to_csv(OUT / "panel_regression_comparators.csv", index=False, float_format="%.4f")
+fe_t.to_csv(OUT / "panel_regression_comparators.csv", index=False, float_format="%.6g")
 print(fe_t[["method", "rmse", "vs_last1_gain", "vs_last1_two_way_lo", "vs_last1_two_way_hi", "vs_last1_years_better"]].round(3).to_string(index=False))
 pd.DataFrame({k: v.values for k, v in fe.items()}).assign(region=test.region.values, harvest_year=test.harvest_year.values, y=test.y.values).to_csv(OUT / "panel_regression_predictions.csv", index=False, float_format="%.6g")
