@@ -62,7 +62,7 @@
 
 This repository contains the code, raw and prepared data tables, analysis governance documents, literature audit, and verified outputs for the MS thesis of **Abdulrahman Alrehaili** (Islamic University of Madinah) and the accompanying journal manuscript:
 
-> *Can explainable machine learning identify the drivers of regional crop yield? Evidence from 39 wheat and maize panels and a small-data test on date palm.*
+> *Test Before You Explain: SHAP and LIME in Crop Yield Models*
 
 The project evaluates whether post-hoc explainable AI (XAI) methods (**SHAP** and **LIME**) recover reliable environmental drivers of regional crop yield, or whether unstable explanations emerge when predictive models fail to beat simple yield-history baselines.
 
@@ -151,7 +151,7 @@ Verified outputs from [`date_palm_study/results/explain_summary.json`](date_palm
 - **SHAP top-five stability (common `last1` anchor, year excluded):** Jaccard overlap is **`0.35`** for both Random Forest and Ridge; **`18 / 19`** shuffled-yield sets match or exceed the real-data overlap in each model (whereas all `19 / 19` synthetic known-driver sets exceed it, with medians `0.56` and `0.52`).
 - **LIME local fidelity:** Median local surrogate `R²` is **`0.607`** (range `0.350–0.666`) on Random Forest and **`1.000`** on Ridge; RF-SHAP vs. Ridge-SHAP rank correlation is only **`0.264`**.
 - **Weather-differences check:** Replacing weather levels with year-to-year weather differences under the `last1` anchor yields no skill for any learner (RMSE `0.658–0.685` vs. `0.632 t/ha`), even though the same rule detects climate skill in `88%` of synthetic datasets at 60% climate variance.
-- **Detectable effect size:** Injecting known two-variable climate effects on top of real yields (`detectable_effect.py`) shows that weather-difference models reach `100%` detection at `1.0 t/ha` (`8%` at `0.25`, `33%` at `0.5 t/ha`). Only climate effects larger than the typical year-to-year yield change (`0.63 t/ha`) can be excluded with confidence.
+- **Detectable effect size:** Injecting known two-variable climate effects on top of real yields (`detectable_effect.py`) shows that weather-difference models reach `100%` detection at `1.0 t/ha` (`8%` at `0.25`, `33%` at `0.5 t/ha`). This design was chosen after the results were known. The planned design found a planted effect of `1.5 t/ha`, more than twice the typical year-to-year yield change (`0.63 t/ha`), in only `21%` of runs, so no climate effect can be ruled out.
 
 <div align="center">
   <img src="date_palm_study/results/figure_1_stability.png" alt="Figure 1: Top-five SHAP factor frequency across 30 region-resampled refits vs. 19 shuffled-yield sets" width="92%" />
@@ -368,7 +368,7 @@ Exact download URLs, access dates, and SHA-256 checksums for Study 2 raw files a
 - **Soil confounding:** SoilGrids provides one fixed value per region (`11` regions → `11` unique soil values), so soil effects cannot be separated from other persistent regional differences; no soil driver is claimed.
 - **Unmodeled management factors:** No regional yearly data were available for irrigation volume, cultivar mix, or usable regional soil salinity (the Ivushkin et al. 2019 map reports zero saline land at all Qassim and Al-Ahsa sites); national nitrogen use is tested only as a supplementary check.
 - **Anchor sensitivity:** Under a common `last1` anchor, real-data SHAP stability (`0.35` Jaccard) is indistinguishable from shuffled yields (`18 / 19` shuffled sets ≥ real). Switching to a common `all`-year mean anchor raises Random Forest overlap to `0.49` with soil organic carbon leading, likely reflecting regional trends rather than annual weather.
-- **Statistical power:** With `143` region-years (`55` test rows), only climate effects larger than the typical annual yield fluctuation (`0.63 t/ha`) are excluded with high confidence; smaller climate effects cannot be ruled out.
+- **Statistical power:** With `143` region-years (`55` test rows), the planned design found a planted climate effect of `1.5 t/ha`, more than twice the typical annual yield change (`0.63 t/ha`), in only `21%` of runs, so no climate effect can be ruled out.
 - **Threshold artifacts:** Synthetic straight-line tests in `thresholds.py` showed that Random Forest boundary flattening can trigger false "established" thresholds; threshold outputs are therefore reported strictly as model descriptions, not biological properties of date palm.
 
 <img src="docs/assets/divider.svg" alt="" width="100%" />

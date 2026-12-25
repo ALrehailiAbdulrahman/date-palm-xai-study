@@ -126,3 +126,10 @@ Written before this code was run, and after all earlier results had been seen. T
 - **D. Settings:** all four models chose last year's yield in all test years. Shuffled sets chose it in 4 of 95 (Random Forest) and 3 of 95 (ridge) cases.
 - **E. Detectable effect:** the planned design found nothing up to 1 t/ha and 21% of the effects of 1.5 t/ha. The version with weather differences found 8, 33, 100 and 100% at 0.25, 0.5, 1 and 1.5 t/ha. Only effects larger than the usual yearly change (0.63 t/ha) are excluded with some confidence.
 - **Meaning:** no planned conclusion changed. The earlier statement on shuffled yields now holds for a common anchor of last year's yield, and the dependence on the anchor is reported.
+
+## 25 December 2026: corrections to two entries above
+
+Written after all results were known. No code, result or planned conclusion changed.
+
+- **Ten-item checklist:** the entry above says nine items met. The paper counts eight as met and two in part: item 4 (year label), and also item 3 (wrong-season check), because neither the following nor the previous year is a clean wrong season here.
+- **E. Detectable effect:** the entry above says that effects larger than the usual yearly change (0.63 t/ha) are excluded with some confidence. That is too strong. Only the version with weather differences, chosen after the results were known, found effects of 1 t/ha in all runs. The planned design found an effect of 1.5 t/ha in 21% of runs. The paper therefore says that no climate effect can be ruled out.
