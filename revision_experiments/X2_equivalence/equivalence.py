@@ -94,7 +94,7 @@ for name, t in tables:
             row[f"non_inferior_{int(d*100)}pct"] = bool(hi < np.log(1 + d))
         rows.append(row)
 res = pd.DataFrame(rows)
-res.to_csv(OUT / "equivalence_table.csv", index=False, float_format="%.2f")
+res.to_csv(OUT / "equivalence_table.csv", index=False, float_format="%.6g")  # full precision: the paper rounds once
 prim = res[res.estimator == "RE, country-clustered (primary)"]
 print(prim.drop(columns="estimator").to_string(index=False))
 print("\nAll estimators:"); print(res[["comparison", "estimator", "effect_pct", "ci90_lo_pct", "ci90_hi_pct", "verdict_5pct", "verdict_3pct"]].to_string(index=False))
