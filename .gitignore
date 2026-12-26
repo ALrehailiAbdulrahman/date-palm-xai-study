@@ -48,3 +48,4 @@ revision_experiments/**/fe_preds/
 revision_experiments/ED-10e/raw_1984_2013/
 revision_experiments/**/log*.txt
 revision_experiments/**/*_log.txt
+/audit
